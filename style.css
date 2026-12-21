@@ -973,6 +973,11 @@ display: none!important;
   margin-top: 0.3rem;
 }
 
+.aboutimg {
+  margin-top: 30px;
+  width: 420px;
+}
+
 /* Responsive for mobile */
 @media (max-width: 767px) {
   .about {
@@ -993,7 +998,7 @@ display: none!important;
 }
 
 .aboutimg {
-  max-width: 63%; 
+  max-width: 100%; 
 }
 
 /* Contact Page */ 
@@ -1262,6 +1267,32 @@ display: none!important;
   width: calc(50% - 1rem); /* half width minus half the gap */
   display: block;
   object-fit: cover;
+}
+
+.gallery-row.triple {
+  display: block;
+  columns: 3;
+  column-gap: 20px;
+}
+
+.gallery-row.triple img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 2rem;
+  break-inside: avoid;
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+  .gallery-row.triple {
+    columns: 2;
+    column-gap: 1rem;
+  }
+
+  .gallery-row.triple img {
+    margin-bottom: 1rem;
+  }
 }
 
 /* Responsive gallery */
