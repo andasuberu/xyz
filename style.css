@@ -976,6 +976,7 @@ display: none!important;
 .aboutimg {
   margin-top: 30px;
   width: 420px;
+  max-width: 63%; 
 }
 
 /* Responsive for mobile */
@@ -983,6 +984,10 @@ display: none!important;
   .about {
     flex-direction: column;
     margin: 3rem auto 4rem auto;
+  }
+
+  .aboutimg {
+  max-width: 63%; 
   }
 
   .about-left h1.line2 {
@@ -995,10 +1000,6 @@ display: none!important;
     margin-top: 1.5rem; /* spacing under About Me */
     font-size: 1.2rem;
   }
-}
-
-.aboutimg {
-  max-width: 100%; 
 }
 
 /* Contact Page */ 
